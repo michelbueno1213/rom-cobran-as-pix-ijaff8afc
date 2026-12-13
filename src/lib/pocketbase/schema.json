@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10T20:46:40.000Z",
+  "generatedAt": "2026-12-13T17:14:55.035Z",
   "collections": [
     {
       "name": "users",
@@ -119,8 +119,8 @@
       "name": "rom_charges",
       "type": "base",
       "apiRules": {
-        "list": "",
-        "view": "",
+        "list": "@request.auth.id != \"\" && user_id = @request.auth.id",
+        "view": "@request.auth.id != \"\" && user_id = @request.auth.id",
         "create": "@request.auth.id != \"\" && user_id = @request.auth.id",
         "update": "@request.auth.id != \"\" && user_id = @request.auth.id",
         "delete": "@request.auth.id != \"\" && user_id = @request.auth.id"
@@ -184,8 +184,8 @@
       "name": "rom_homolog_charges",
       "type": "base",
       "apiRules": {
-        "list": "",
-        "view": "",
+        "list": "@request.auth.id != \"\" && user_id = @request.auth.id",
+        "view": "@request.auth.id != \"\" && user_id = @request.auth.id",
         "create": "@request.auth.id != \"\" && user_id = @request.auth.id",
         "update": "@request.auth.id != \"\" && user_id = @request.auth.id",
         "delete": "@request.auth.id != \"\" && user_id = @request.auth.id"
